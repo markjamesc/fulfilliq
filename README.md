@@ -1,3 +1,6 @@
+> **Archived historical baseline.**  
+> Successor — [fulfilliq-2.0](https://github.com/markjamesc/fulfilliq-2.0)
+
 # FulfillIQ
 
 > **Version 1 historical baseline.** Start with [FulfillIQ 2.0](https://github.com/markjamesc/fulfilliq-2.0) for the current case study, independent SQL/R reconciliation, and completed simulation handoff. The V1 results and analytical artifacts below describe the original run; its counts are not interchangeable with V2.
